@@ -1,0 +1,65 @@
+CPython: 3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]
+System: 64-bit
+Platform: Windows-11-10.0.26200-SP0
+Testing directory: benchmarks/
+> benchmarks/dict_0.py
+  cpython:  0.774489s (100%)
+  pocketpy: 0.273341s (35.29%)
+> benchmarks/dict_1.py
+  cpython:  0.713070s (100%)
+  pocketpy: 0.777652s (109.06%)
+> benchmarks/dumps_loads_json.py
+  cpython:  1.339841s (100%)
+  pocketpy: 2.570897s (191.88%)
+> benchmarks/dumps_loads_pkl.py
+  cpython:  0.373610s (100%)
+  pocketpy: 0.281511s (75.35%)
+> benchmarks/fib.py
+  cpython:  2.140357s (100%)
+  pocketpy: 3.279640s (153.23%)
+> benchmarks/function_0.py
+  cpython:  2.265461s (100%)
+  pocketpy: 1.749578s (77.23%)
+> benchmarks/function_1.py
+  cpython:  2.506421s (100%)
+  pocketpy: 2.117147s (84.47%)
+> benchmarks/ldtk_json.py
+  cpython:  0.229619s (100%)
+  pocketpy: 0.289274s (125.98%)
+> benchmarks/loop_0.py
+  cpython:  0.375628s (100%)
+  pocketpy: 0.152146s (40.50%)
+> benchmarks/loop_0_if.py
+  cpython:  0.548437s (100%)
+  pocketpy: 0.372041s (67.84%)
+> benchmarks/loop_1.py
+  cpython:  0.616852s (100%)
+  pocketpy: 0.360134s (58.38%)
+> benchmarks/loop_2.py
+  cpython:  0.796708s (100%)
+  pocketpy: 0.383445s (48.13%)
+> benchmarks/loop_3.py
+  cpython:  2.693277s (100%)
+  pocketpy: 1.567213s (58.19%)
+> benchmarks/loop_4.py
+  cpython:  0.273936s (100%)
+  pocketpy: 0.765057s (279.28%)
+> benchmarks/primes.py
+  cpython:  3.773224s (100%)
+  pocketpy: 4.419936s (117.14%)
+> benchmarks/recursive.py
+  cpython:  0.070191s (100%)
+  pocketpy: 0.014608s (20.81%)
+> benchmarks/simple.py
+  cpython:  0.334451s (100%)
+  pocketpy: 0.242269s (72.44%)
+> benchmarks/sort.py
+  cpython:  0.237409s (100%)
+  pocketpy: 0.192604s (81.13%)
+> benchmarks/sum.py
+  cpython:  0.046362s (100%)
+  pocketpy: 0.009234s (19.92%)
+> benchmarks/vec.py
+  cpython:  5.400724s (100%)
+  pocketpy: 4.220909s (78.15%)
+ALL BENCHMARKS COMPLETED
